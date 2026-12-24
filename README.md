@@ -77,13 +77,13 @@ One detail worth noting: both chronic causes show a brief dip around 2020. If th
 
 **Cardiovascular disease.** In 1990 Italy carried the higher share (~22%) followed by Morocco (~19%) and Egypt (~18%), while Tunisia was much lower (9%). Over the following three decades Italy's share declined to around 16%, consistent with its post-transition status and decades of prevention and management infrastructure. The North African countries moved in the opposite direction, rising throughout the period. The divergence fits transition theory: these countries are mid-transition, with chronic burden still climbing as populations age and urbanise and as infectious burden recedes.
 
-**Respiratory infections and tuberculosis.** The three North African countries decline, while Italy stays low at about 1–1.5%. The North African countries begin far higher (roughly 9–15%) than Italy (1–2%) and fall to approximately 3–5.5%, clear evidence of progress through the transition. The 2020–21 spike appears in all four countries and reflects pandemic-era classification and reporting rather than a reversal of the long-term trend.
+**Respiratory infections and tuberculosis.** The three North African countries decline, while Italy stays low at about 1–1.5%. The North African countries begin far higher (roughly 9–15%) than Italy (1.2%) and fall to approximately 3–5.5%, clear evidence of progress through the transition. The 2020–21 spike appears in all four countries and reflects pandemic-era classification and reporting rather than a reversal of the long-term trend.
 
 ### Figure 3: Tunisia vs Italy with uncertainty intervals
 
 ![Disease burden transition overview](figures/Disease_burden_transition_overview.png)
 
-Restricting to Tunisia and Italy at eight snapshot years and showing the GBD uncertainty bounds confirms that the direction of the shift is not an artefact of estimate uncertainty: Italy's cardiovascular share falls and Tunisia's rises, while both countries' respiratory burden falls, with the gap between them narrowing.
+Restricting to Tunisia and Italy at eight snapshot years and showing the GBD uncertainty bounds suggests that the direction of the shift is not an artefact of estimate uncertainty: Italy's cardiovascular share falls and Tunisia's rises, although Tunisia's 1990 and 2023 ranges overlap slightly, so this rise is less certain. Tunisia's respiratory burden falls, while Italy's stays low and then rises to about 3% in 2023, with the gap between them narrowing.
 
 ## Interpretation
 
