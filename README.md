@@ -59,7 +59,7 @@ Built with `pandas`, `seaborn`, and `matplotlib`.
 
 ## Results
 
-### Figure 1 — Disease burden shift in Tunisia, 1990–2023
+### Figure 1: Disease burden shift in Tunisia, 1990–2023
 
 ![Disease burden shift in Tunisia](figures/Disease_Burden_Shift_Tunisia.png)
 
@@ -71,15 +71,15 @@ Cardiovascular disease rises gradually from roughly 9% in 1990 to 13% in 2023, a
 
 One detail worth noting: both chronic causes show a brief dip around 2020. If the pandemic raised respiratory burden, why did chronic burden not also rise? The more likely explanation is a **reporting artefact**: disruption of routine diagnosis and reporting during the pandemic rather than a real reduction in chronic disease.
 
-### Figure 2 — Four Mediterranean countries compared
+### Figure 2: Four Mediterranean countries compared
 
 ![Disease burden across four Mediterranean countries](figures/Disease_burden_across_4_mediterranean_countries.png)
 
 **Cardiovascular disease.** In 1990 Italy carried the higher share (~22%) followed by Morocco (~19%) and Egypt (~18%), while Tunisia was much lower (9%). Over the following three decades Italy's share declined to around 16%, consistent with its post-transition status and decades of prevention and management infrastructure. The North African countries moved in the opposite direction, rising throughout the period. The divergence fits transition theory: these countries are mid-transition, with chronic burden still climbing as populations age and urbanise and as infectious burden recedes.
 
-**Respiratory infections and tuberculosis.** All four countries decline from 1990 to 2019 and converge. The North African countries begin far higher (roughly 9–15%) than Italy (1–2%) and fall to approximately 4–5% by 2019, clear evidence of progress through the transition. The 2020–21 spike appears in all four countries and reflects pandemic-era classification and reporting rather than a reversal of the long-term trend.
+**Respiratory infections and tuberculosis.** The three North African countries decline, while Italy stays low at about 1–1.5%. The North African countries begin far higher (roughly 9–15%) than Italy (1–2%) and fall to approximately 3–5.5%, clear evidence of progress through the transition. The 2020–21 spike appears in all four countries and reflects pandemic-era classification and reporting rather than a reversal of the long-term trend.
 
-### Figure 3 — Tunisia vs Italy with uncertainty intervals
+### Figure 3: Tunisia vs Italy with uncertainty intervals
 
 ![Disease burden transition overview](figures/Disease_burden_transition_overview.png)
 
