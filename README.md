@@ -46,6 +46,7 @@ data/        GBD export (CSV) + IHME citation
 figures/     generated plots (PNG)
 scripts/     eda-gbd.ipynb
 ```
+**data/*: not included, see below (#reproducing the analysis)
 
 ## Method
 
@@ -105,6 +106,12 @@ The practical implication is that Tunisia's health system faces a **double burde
 * Widen the country set beyond these four
 
 ## Reproducing the analysis
+### Getting the data
+The data is not included in this repository.
+1. Open the IHME GBD Results Tool: https://vizhub.healthdata.org/gbd-results/
+2. Select: DALYs, Percent, both sexes, all ages, 1990–2023,
+   the four countries and the five causes listed under "Data".
+3. Download the CSV and save it as `data/gbd-data.csv`.
 
 ```bash
 git clone https://github.com/Sarra4299/mediterranean-gbd-transition.git
