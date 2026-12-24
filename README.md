@@ -2,18 +2,15 @@
 
 Comparative analysis of the epidemiological transition in Tunisia and its Mediterranean neighbours, based on Global Burden of Disease (GBD) data, 1990–2023.
 
-
 ## Research question
+Is Tunisia ,a middle-income Mediterranean country in North Africa, undergoing an epidemiological transition from infectious disease dominance towards chronic disease dominance?
 
-Is Tunisia a middle-income Mediterranean country in North Africa undergoing an epidemiological transition from infectious-disease dominance towards chronic-disease dominance?
-
-The analysis examines Tunisia's disease burden over three decades and compares its trajectory to two reference groups:
+This analysis examines Tunisia's disease burden over three decades and compares its trajectory to two reference groups:
 
   **Morocco and Egypt**: North African neighbours at a comparable stage of development
   **Italy**: a high-income European Mediterranean country that has already completed the transition
 
 Comparing these trajectories makes it possible to locate each country along the transition and to form hypotheses about the drivers acting at different stages of economic development.
-
 
 ## Background: the metrics
 
@@ -25,7 +22,6 @@ Comparing these trajectories makes it possible to locate each country along the 
 Because DALYs combine mortality and morbidity into a single figure, burden can be compared directly across causes and populations. All values in this analysis are expressed as a **percentage of total DALYs**, i.e. the *relative share* of the national burden attributable to each cause, not absolute counts.
 
 Each estimate comes with an **upper and lower uncertainty bound**, which is used explicitly in the third figure.
-
 
 
 ## Data
@@ -43,7 +39,6 @@ Each estimate comes with an **upper and lower uncertainty bound**, which is used
 The five causes were chosen to cover both sides of the transition: three chronic/non-communicable causes and two infectious ones.
 
 
-
 ## Repository structure
 
 ```
@@ -51,8 +46,6 @@ data/        GBD export (CSV) + IHME citation
 figures/     generated plots (PNG)
 scripts/     eda-gbd.ipynb
 ```
-
-
 
 ## Method
 
@@ -63,8 +56,6 @@ scripts/     eda-gbd.ipynb
 
 Built with `pandas`, `seaborn`, and `matplotlib`.
 
-
-
 ## Results
 
 ### Figure 1 — Disease burden shift in Tunisia, 1990–2023
@@ -73,7 +64,7 @@ Built with `pandas`, `seaborn`, and `matplotlib`.
 
 Alzheimer's disease and other dementias stay below 3% throughout, a small and stable share of the national burden.
 
-Respiratory infections and tuberculosis start as the largest of the five causes at roughly 11% in 1990 and decline steadily to around 4–5% by 2019. A sharp spike to approximately 33% appears around 2020 before returning to 4–5% in 2023 ,almost certainly the COVID-19 pandemic, which primarily affects the respiratory system.
+Respiratory infections and tuberculosis start as the largest of the 5 causes at roughly 11% in 1990 and decline steadily to around 4–5% by 2019. A sharp spike to approximately 33% appears around 2020 before returning to 4–5% in 2023 ,almost certainly the COVID-19 pandemic, which primarily affects the respiratory system.
 
 Cardiovascular disease rises gradually from roughly 9% in 1990 to 13% in 2023, and diabetes and kidney diseases follow a similar upward pattern. This combination, infectious burden falling, chronic burden rising, is the signature of the epidemiological transition.
 
@@ -83,7 +74,7 @@ One detail worth noting: both chronic causes show a brief dip around 2020. If th
 
 ![Disease burden across four Mediterranean countries](figures/Disease_burden_across_4_mediterranean_countries.png)
 
-**Cardiovascular disease.** The trajectories cross. In 1990 Italy carried the higher share (roughly 23%) against 9–12% in the North African countries. Over the following three decades Italy's share declined to around 16%, consistent with its post-transition status and decades of prevention and management infrastructure. The North African countries moved in the opposite direction, rising throughout the period. The divergence fits transition theory: these countries are mid-transition, with chronic burden still climbing as populations age and urbanise and as infectious burden recedes.
+**Cardiovascular disease.** In 1990 Italy carried the higher share (~22%) followed by Morocco (~19%) and Egypt (~18%), while Tunisia was much lower (9%). Over the following three decades Italy's share declined to around 16%, consistent with its post-transition status and decades of prevention and management infrastructure. The North African countries moved in the opposite direction, rising throughout the period. The divergence fits transition theory: these countries are mid-transition, with chronic burden still climbing as populations age and urbanise and as infectious burden recedes.
 
 **Respiratory infections and tuberculosis.** All four countries decline from 1990 to 2019 and converge. The North African countries begin far higher (roughly 9–15%) than Italy (1–2%) and fall to approximately 4–5% by 2019, clear evidence of progress through the transition. The 2020–21 spike appears in all four countries and reflects pandemic-era classification and reporting rather than a reversal of the long-term trend.
 
@@ -93,8 +84,6 @@ One detail worth noting: both chronic causes show a brief dip around 2020. If th
 
 Restricting to Tunisia and Italy at eight snapshot years and showing the GBD uncertainty bounds confirms that the direction of the shift is not an artefact of estimate uncertainty: Italy's cardiovascular share falls and Tunisia's rises, while both countries' respiratory burden falls, with the gap between them narrowing.
 
-
-
 ## Interpretation
 
 Tunisia shows the expected transition pattern over 1990–2023: infectious burden down, chronic burden up. It sits between its North African neighbours and Italy, and its trajectory points towards the profile Italy already has, but Italy's own decline in cardiovascular burden shows that the rising phase is not permanent, and that the eventual plateau depends on prevention and health-system capacity rather than on time alone.
@@ -103,7 +92,7 @@ The practical implication is that Tunisia's health system faces a **double burde
 
 ## Limitations
 
-* The analysis uses **relative** burden (percentage of total DALYs). A rising share can reflect either a genuine increase in chronic disease or a fall in other causes. Absolute rates would be needed to separate the two.
+* The analysis uses **relative** burden (percentage of total DALYs). A rising share can reflect either an increase in chronic disease or a fall in other causes. Absolute rates would be needed to separate the two.
 * Only five cause groups, so this is nowhere near the full GBD hierarchy.
 * Everything here is descriptive. No trend testing, no modelling, no formal comparison between countries.
 * The 2020–21 values are affected by pandemic reporting disruption and shouldn't be read as clean estimates.
@@ -114,8 +103,6 @@ The practical implication is that Tunisia's health system faces a **double burde
 * Add HALE (Healthy Life Expectancy) as a second outcome
 * Fit trend models instead of reading trends off the plots by eye
 * Widen the country set beyond these four
-
-
 
 ## Reproducing the analysis
 
